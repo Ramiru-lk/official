@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramiru Thissera — Graphic &amp; Multimedia Designer</title>
+<meta name="description" content="Ramiru Thissera — Graphic Designer &amp; Multimedia Designer. Portfolio, case studies and creative journal.">
+
+<!-- ============================================================
+     FONTS
+     Display: Bricolage Grotesque (expressive, large headlines)
+     Body:    Inter (readable, neutral)
+     Mono:    JetBrains Mono (metadata, labels, editorial detail)
+     ============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     AMBIENT BACKGROUND
+     Slow-moving warm light field, sits behind everything.
+     ============================================================ -->
+<div class="ambient" aria-hidden="true">
+  <div class="ambient__field ambient__field--a"></div>
+  <div class="ambient__field ambient__field--b"></div>
+  <div class="ambient__field ambient__field--c"></div>
+  <div class="ambient__grain"></div>
+</div>
+
+<!-- Cursor-follow glass light (desktop only, added by script.js) -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAVIGATION — floating liquid glass bar
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav__inner glass">
+    <a href="#top" class="nav__logo" aria-label="Ramiru Thissera — home">
+      <!-- Replace images/logo.png with your own logo. -->
+      <img src="images/logo.png" alt="Ramiru Thissera logo" class="nav__logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+      <span class="nav__logo-fallback">RT</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#top">Ramiru</a>
+      <a href="#work">Work</a>
+      <a href="#journal">Journal</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile glass menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__glass glass">
+    <a href="#top">Ramiru</a>
+    <a href="#work">Work</a>
+    <a href="#journal">Journal</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Portfolio &amp; Creative Journal</p>
+      <h1 class="hero__name reveal">
+        <span class="hero__name-line">RAMIRU</span>
+        <span class="hero__name-line hero__name-line--accent">THISSERA</span>
+      </h1>
+      <p class="hero__role reveal">Graphic Designer <span class="hero__dot">·</span> Multimedia Designer</p>
+      <p class="hero__statement reveal">Creating visuals, experimenting with ideas, and turning concepts into experiences.</p>
+
+      <div class="hero__actions reveal">
+        <a href="#work" class="btn btn--glass btn--primary">
+          <span>View My Work</span>
+        </a>
+        <a href="#journal" class="btn btn--glass">
+          <span>Explore Journal</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__portrait reveal" aria-hidden="false">
+      <!-- Replace images/profile.jpg with your own photograph. -->
+      <div class="portrait-frame glass">
+        <img src="images/profile.jpg" alt="Portrait of Ramiru Thissera" class="portrait-frame__img" onerror="this.parentElement.classList.add('portrait-frame--empty')">
+        <div class="portrait-frame__empty-label">Add images/profile.jpg</div>
+        <div class="portrait-frame__sheen"></div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-cue" aria-hidden="true">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CURRENTLY CREATING
+       ============================================================ -->
+  <section class="currently" id="currently">
+    <div class="currently__panel glass reveal">
+      <p class="eyebrow">Currently Creating</p>
+      <p class="currently__text" id="currentlyText">Loading latest update…</p>
+      <span class="currently__pulse" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SELECTED WORK
+       ============================================================ -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Selected Work</h2>
+    </div>
+
+    <div class="work__grid" id="workGrid">
+      <!-- Project cards injected by script.js -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CREATIVE JOURNAL
+       ============================================================ -->
+  <section class="journal" id="journal">
+    <div class="section-head reveal">
+      <p class="eyebrow">Personal Feed</p>
+      <h2>Journal</h2>
+    </div>
+
+    <div class="journal__feed" id="journalFeed">
+      <!-- Journal posts injected by script.js -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section class="about" id="about">
+    <div class="about__grid">
+      <div class="about__text reveal">
+        <p class="eyebrow">About</p>
+        <h2>About Ramiru</h2>
+        <!-- Replace this biography with your own. -->
+        <p class="about__bio" id="aboutBio">
+          Ramiru Thissera is a graphic and multimedia designer interested in visual storytelling, experimental design and digital experiences.
+        </p>
+      </div>
+
+      <div class="about__panels">
+        <div class="about__panel glass reveal">
+          <h3>Skills</h3>
+          <div class="tags" id="skillsTags"></div>
+        </div>
+        <div class="about__panel glass reveal">
+          <h3>Software</h3>
+          <div class="tags" id="softwareTags"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="contact__bg" aria-hidden="true"></div>
+    <div class="contact__inner reveal">
+      <p class="eyebrow eyebrow--light">Get In Touch</p>
+      <h2>Let's Create<br>Something</h2>
+      <div class="contact__links" id="contactLinks"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Ramiru Thissera. All rights reserved.</p>
+    <p class="footer__note">Designed &amp; built as a static site — hosted on GitHub Pages.</p>
+  </footer>
+
+</main>
+
+<!-- ============================================================
+     PROJECT DETAIL MODAL — Liquid glass case-study overlay
+     ============================================================ -->
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__backdrop" id="modalBackdrop"></div>
+  <div class="modal__panel glass">
+    <button class="modal__close" id="modalClose" aria-label="Close project">&times;</button>
+    <div class="modal__scroll">
+      <div class="modal__hero">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal__body">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal__year" id="modalYear"></p>
+        <p class="modal__description" id="modalDescription"></p>
+
+        <div class="modal__meta">
+          <div>
+            <h4>My Role</h4>
+            <p id="modalRole"></p>
+          </div>
+          <div>
+            <h4>Tools Used</h4>
+            <div class="tags" id="modalTools"></div>
+          </div>
+        </div>
+
+        <div class="modal__process" id="modalProcessWrap">
+          <h4>Process</h4>
+          <p id="modalProcess"></p>
+        </div>
+
+        <div class="modal__gallery" id="modalGallery"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
